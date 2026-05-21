@@ -1,0 +1,36 @@
+{
+  "env": {
+    "node": true,
+    "es2022": true,
+    "jest": true
+  },
+  "parserOptions": {
+    "ecmaVersion": 2022,
+    "sourceType": "module"
+  },
+  "rules": {
+    "no-unused-vars": ["warn", { "argsIgnorePattern": "^_" }],
+    "no-console": "off",
+    "prefer-const": "error",
+    "no-var": "error",
+    "eqeqeq": ["error", "always"],
+    "no-throw-literal": "error",
+    "prefer-template": "warn"
+  },
+  "overrides": [
+    {
+      "files": ["client/src/**/*.js"],
+      "env": {
+        "browser": true,
+        "es2022": true
+      },
+      "parserOptions": {
+        "ecmaFeatures": { "jsx": true }
+      },
+      "plugins": ["react"],
+      "rules": {
+        "react/jsx-uses-vars": "error"
+      }
+    }
+  ]
+}
